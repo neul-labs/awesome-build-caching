@@ -75,6 +75,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [BuildKit](https://github.com/moby/buildkit) - Container image builder behind docker build, with layer caching and exportable cache back ends such as registries and CI caches.
 - [cargo-chef](https://github.com/LukeMathWalker/cargo-chef) - Cargo subcommand that splits Rust dependency builds into their own Docker layer so they are cached between image builds.
 - [Dagger](https://github.com/dagger/dagger) - Engine for writing build and CI pipelines as code that caches each operation by its inputs.
+- [Docker Buildx](https://github.com/docker/buildx) - Docker CLI plugin for extended builds with BuildKit, including layer cache export and import to registries and local directories for CI reuse.
 - [Earthly](https://github.com/earthly/earthly) - Build tool combining Dockerfile and Makefile ideas, with layer caching and a shared remote cache.
 - [kaniko (Chainguard)](https://github.com/chainguard-forks/kaniko) - Maintained fork of kaniko, which builds container images inside Kubernetes without a Docker daemon and can cache layers in a registry.
 
