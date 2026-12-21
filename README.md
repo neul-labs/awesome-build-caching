@@ -42,6 +42,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [BuildBuddy](https://github.com/buildbuddy-io/buildbuddy) - Open-core build event viewer, result store, remote cache and remote execution service for Bazel.
 - [Buildfarm](https://github.com/buildfarm/buildfarm) - Remote caching and execution service for Bazel and other Remote Execution API clients.
 - [BuildGrid](https://gitlab.com/BuildGrid/buildgrid) - Python implementation of a Remote Execution API server with a cache, scheduler and workers.
+- [FosterStack Cache](https://github.com/fosterstack/cache) - Self-hosted remote build cache server for Gradle and the Maven Build Cache Extension that stores entries on disk and evicts the least recently used ones at a size cap.
 - [Turborepo remote cache](https://github.com/ducktors/turborepo-remote-cache) - Self-hosted implementation of the Turborepo custom remote cache server with several storage back ends.
 
 ## Protocols and client libraries
