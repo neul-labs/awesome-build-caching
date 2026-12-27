@@ -104,6 +104,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Gradle build cache](https://docs.gradle.org/current/userguide/build_cache.html) - Gradle user guide chapter on making tasks cacheable and using a shared remote cache.
 - [Nx caching](https://nx.dev/docs/concepts/how-caching-works) - Explanation of how Nx computes task hashes and replays cached results.
 - [Turborepo remote caching](https://turborepo.com/docs/core-concepts/remote-caching) - Turborepo documentation on sharing task caches between machines and CI.
+- [Zipline Actions cache](https://zipline.fast/docs/cache) - Documentation of how actions/cache and the setup actions' built-in caches behave on Zipline's GitHub Actions runners, with restore keys, cross-branch scopes and expiry.
 
 ## Related lists
 
